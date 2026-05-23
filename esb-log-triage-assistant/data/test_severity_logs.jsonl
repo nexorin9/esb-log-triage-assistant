@@ -1,0 +1,4 @@
+{"interface_name": "/api/his/patient", "error_code": "CRITICAL_001", "error_message": "Database connection fatal error", "timestamp": "2026-05-23 10:00:00", "service_name": "HIS_SERVICE", "caller": "CLINIC_SYSTEM"}
+{"interface_name": "/api/lis/order", "error_code": "ERR_LIS_500", "error_message": "LIS service internal error", "timestamp": "2026-05-23 10:01:00", "service_name": "LIS_SERVICE", "caller": "WARD_SYSTEM"}
+{"interface_name": "/api/pacs/image", "error_code": "WARN_PACS_301", "error_message": "PACS redirect notice", "timestamp": "2026-05-23 10:02:00", "service_name": "PACS_SERVICE", "caller": "RADIOLOGY_SYSTEM"}
+{"interface_name": "/api/pharmacy/dispense", "error_code": "INFO_PHAR_100", "error_message": "Pharmacy dispense info", "timestamp": "2026-05-23 10:03:00", "service_name": "PHARMACY_SERVICE", "caller": "NURSE_STATION"}

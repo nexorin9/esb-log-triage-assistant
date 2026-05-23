@@ -1,0 +1,12 @@
+# ESB Log Triage Assistant - Dependencies
+# Core dependencies
+anthropic>=0.40.0
+rich>=13.7.0
+pydantic>=2.5.0
+pytest>=8.0.0
+pyyaml>=6.0.1
+click>=8.1.7
+python-dotenv>=1.0.0
+
+# Optional dependencies for output formats
+openpyxl>=3.1.2

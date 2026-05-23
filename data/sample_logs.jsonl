@@ -1,0 +1,20 @@
+{"interface": "HIS001", "code": "ERR_TIMEOUT", "message": "Connection to database timeout after 30s", "time": "2026-05-23 08:00:00", "service": "his_patient_registry", "caller": "nursing_station"}
+{"interface": "LIS002", "code": "ERR_AUTH", "message": "Authentication token expired", "time": "2026-05-23 08:05:00", "service": "lis_lab_orders", "caller": "emr_system"}
+{"interface": "PACS003", "code": "ERR_VALIDATION", "message": "Patient ID format invalid: contains special characters", "time": "2026-05-23 08:10:00", "service": "pacs_image_storage", "caller": "registration Desk"}
+{"interface": "EMR004", "code": "ERR_SERVICE", "message": "Service unavailable: department code not found", "time": "2026-05-23 08:15:00", "service": "emr_clinical_notes", "caller": "doctor_workstation"}
+{"interface": "PHARMACY005", "code": "ERR_PARAM", "message": "Drug code parameter missing in prescription request", "time": "2026-05-23 08:20:00", "service": "pharmacy_dispense", "caller": "prescription_system"}
+{"interface": "CDSS006", "code": "ERR_TIMEOUT", "message": "HL7 message routing timeout after 60s", "time": "2026-05-23 08:25:00", "service": "cdss_clinical_decision", "caller": "nursing_station"}
+{"interface": "BILLING007", "code": "ERR_DATA", "message": "Insurance claim data malformed: missing coverage period", "time": "2026-05-23 08:30:00", "service": "billing_claims", "caller": "insurance_interface"}
+{"interface": "RIS008", "code": "ERR_AUTH", "message": "Invalid API signature for RIS endpoint", "time": "2026-05-23 08:35:00", "service": "ris_report_query", "caller": "pacs_viewer"}
+{"interface": "SCHEDULE009", "code": "ERR_SERVICE", "message": "Operating room resource conflict detected", "time": "2026-05-23 08:40:00", "service": "schedule_operation", "caller": "surgery管理系统"}
+{"interface": "ICU010", "code": "ERR_TIMEOUT", "message": "Vital signs monitoring server not responding", "time": "2026-05-23 08:45:00", "service": "icu_monitors", "caller": "bedside_monitor"}
+{"interface": "BLOOD011", "code": "ERR_VALIDATION", "message": "Blood type compatibility check failed: ABO mismatch", "time": "2026-05-23 08:50:00", "service": "blood_bank_interface", "caller": "transfusion_order"}
+{"interface": "ANESTHESIA012", "code": "ERR_PARAM", "message": "Anesthesia dose calculation: patient weight not provided", "time": "2026-05-23 08:55:00", "service": "anesthesia_record", "caller": "surgery_schedule"}
+{"interface": "CONSULT013", "code": "ERR_DATA", "message": "Consultation request rejected: diagnosis code not in approved list", "time": "2026-05-23 09:00:00", "service": "consult_referral", "caller": "outpatient_system"}
+{"interface": "MEDREC014", "code": "ERR_AUTH", "message": "Medical record access denied: insufficient permissions", "time": "2026-05-23 09:05:00", "service": "medrec_archive", "caller": "quality_control"}
+{"interface": "LAB015", "code": "ERR_SERVICE", "message": "Specimen collection container barcode unreadable", "time": "2026-05-23 09:10:00", "service": "lab_specimen", "caller": "nurse_station"}
+{"interface": "RADIOLOGY016", "code": "ERR_TIMEOUT", "message": "DICOM image transfer timeout to PACS archive", "time": "2026-05-23 09:15:00", "service": "radiology_archive", "caller": "ct_scanner"}
+{"interface": "NURSION017", "code": "ERR_VALIDATION", "message": "Nursing assessment form: required field nursing_note missing", "time": "2026-05-23 09:20:00", "service": "nursing_assessment", "caller": "ward_round"}
+{"interface": "DRUG018", "code": "ERR_PARAM", "message": "Prescription refill request: days_supply exceeds maximum allowed", "time": "2026-05-23 09:25:00", "service": "drug_administration", "caller": "pharmacy_system"}
+{"interface": "INSURANCE019", "code": "ERR_DATA", "message": "DRG grouping failed: primary diagnosis code insufficient", "time": "2026-05-23 09:30:00", "service": "insurance_reconciliation", "caller": "billing_system"}
+{"interface": "RECORD020", "code": "ERR_SERVICE", "message": "Electronic signature service temporarily unavailable", "time": "2026-05-23 09:35:00", "service": "record_signature", "caller": "emr_completion"}

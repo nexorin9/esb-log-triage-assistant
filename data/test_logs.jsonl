@@ -1,0 +1,2 @@
+{"interface": "HIS001", "code": "ERR_TIMEOUT", "message": "Connection timeout", "time": "2026-05-23 10:00:00", "service": "his_service", "caller": "nursing_station"}
+{"interface": "LIS002", "code": "ERR_AUTH", "message": "Authentication failed", "time": "2026-05-23 10:01:00", "service": "lis_service", "caller": "emr_system"}
